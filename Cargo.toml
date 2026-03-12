@@ -1,0 +1,8 @@
+[package]
+name = "APReaper"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+archipelago_rs = { git = "https://github.com/nex3/archipelago_rs.git", rev = "refs/pull/34/head" , version = "2.0.0-dev" }
+iced = { version = "0.14.0", features = ["tokio"] }
